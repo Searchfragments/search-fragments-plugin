@@ -1,7 +1,7 @@
 {
   "name": "search-fragments",
   "version": "0.2.3",
-  "description": "The gate before your agent answers: a verdict on whether a half-remembered thing can be reached. Connects to the hosted Search Fragments MCP server; no account needed.",
+  "description": "Know if it can be found before you spend the effort. Checks your agent's guess on a half-remembered thing or a paper before it answers: confirmed with a quoted source, something different, or can't tell. Connects to the hosted Search Fragments MCP server; no account needed.",
   "author": {
     "name": "Search Fragments",
     "url": "https://github.com/Searchfragments"
