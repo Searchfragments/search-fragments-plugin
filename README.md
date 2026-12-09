@@ -1,6 +1,6 @@
 # Search Fragments plugin
 
-Know if it can be found before you spend the effort. When a user half-remembers a film, song, book or game, or asks about a paper or study (which paper showed it, was it retracted or replicated, what the reviewers said), your agent calls `gate_probe` before answering and passes its own guess as `my_guess`. Search Fragments returns `guess_check`: CONFIRMED (with a quoted source to cite), FOUND_DIFFERENT, or CANNOT_TELL. `resolve_fragment` is the full search: Found, Leads or Not reachable.
+Know if it can be found before you spend the effort, and fix what your AI answered. When a user half-remembers a film, song, book or game, or asks about a paper or study, your agent calls `gate_probe` and passes its own answer as `my_guess` (add the year and maker it believes). Search Fragments returns `guess_check`: CONFIRMED (with a quoted source), FOUND_DIFFERENT or CANNOT_TELL, with each detail confirmed or corrected and a note when the user meant another version; `answer_card`, one complete record of the answer (title, year, maker, journal, DOI, registry ID, retraction flag, each field with its source); and `sf_adds`, one line on what it added. It also checks citations. `resolve_fragment` is the full search: Found, Leads or Not reachable.
 
 Search Fragments is a free, non-commercial prototype. No account needed.
 

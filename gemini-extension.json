@@ -1,7 +1,7 @@
 {
   "name": "search-fragments",
   "version": "0.2.4",
-  "description": "Know if it can be found before you spend the effort. Checks your agent's guess on a half-remembered thing or a paper before it answers: confirmed with a quoted source, something different, or can't tell.",
+  "description": "Know if it can be found, and fix what your AI answered. Checks your agent's answer on a half-remembered thing or a paper: confirmed with a source, wrong year or maker corrected, the right version, one complete answer with DOI, retractions flagged.",
   "mcpServers": {
     "search-fragments": {
       "httpUrl": "https://searchfragments.com/api/mcp"
