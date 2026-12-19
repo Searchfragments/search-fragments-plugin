@@ -1,7 +1,7 @@
 {
   "name": "search-fragments",
-  "version": "0.2.4",
-  "description": "Know if it can be found, and fix what your AI answered. Checks your agent's answer on a half-remembered thing or a paper: confirmed with a source, wrong year or maker corrected, the right version, one complete answer with DOI, retractions flagged.",
+  "version": "0.3.0",
+  "description": "One API. Every AI checked. A verdict you can ship. The verdict engine for AI agents and the people who use them: a sourced answer, leads to follow, or not reachable, for a question, a fact, something half-remembered, or a whole document (scan_document).",
   "mcpServers": {
     "search-fragments": {
       "httpUrl": "https://searchfragments.com/api/mcp"
