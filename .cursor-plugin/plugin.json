@@ -1,7 +1,7 @@
 {
   "name": "search-fragments",
-  "version": "0.3.0",
-  "description": "One API. Every AI checked. A verdict you can ship. The verdict engine for AI agents and the people who use them: a sourced answer, leads to follow, or not reachable, for a question, a fact, something half-remembered, or a whole document (scan_document).",
+  "version": "0.3.1",
+  "description": "Cross-check answers, documents, and research all in one place — every AI and source, one verdict.",
   "author": {
     "name": "Search Fragments",
     "email": "hello@searchfragments.com"
