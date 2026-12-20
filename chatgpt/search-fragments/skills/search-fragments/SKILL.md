@@ -12,6 +12,8 @@ Search Fragments tells you whether a half-remembered thing can be reached before
 - The user describes something by its plot, scene, clue or context and cannot name it.
 - The user is looking for a research paper or study they only partly remember.
 - You are not confident of the answer to such a question. Do not use it for well-known facts you can answer directly.
+- The user pastes or uploads a document, an AI-written answer or a list and wants it checked: call `scan_document` with the text. It returns a verdict for each point with its source.
+- The user wants one specific statement checked: call `verify_claim`.
 
 ## How to call it
 
