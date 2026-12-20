@@ -1,12 +1,16 @@
 # Search Fragments plugin
 
-Cross-check answers, documents, and research all in one place — every AI and source, one verdict.
+Cross-check answers and research all in one place.
 
-Cross-check answers, documents, and research all in one place — every AI and source, one verdict. Ask a question or drop in a whole document: Search Fragments is the verdict engine and improvement engine for AI agents and humans. It checks claims, citations, and half-remembered details against every AI and primary source, saving you opening multiple tabs and using multiple agents. Start with a whole document via scan_document (or searchfragments.com/scan), verify a single claim, or trace a half-remembered study or work. Every point gets one clear verdict: supported with quoted provenance, leads worth chasing, or not reachable when sources cannot reach it.
+Ask a question or drop in a document. Search Fragments checks it against every AI and source, and tells you what’s supported, what’s worth chasing, and what can’t be found.
+
+Is what you’re looking for findable?
+
+This saves you opening multiple tabs and using multiple agents.
 
 ## Starter prompts
 
-1. Cross-check this document against primary sources — tell me what's supported, what leads are worth chasing, and what can't be found.
+1. Cross-check this document against primary sources — what's supported, what leads are worth chasing, and what can't be found.
 2. Cross-check this answer or claim against primary sources and give me a sourced verdict with provenance.
 3. Find the primary source or study behind this half-remembered detail — or tell me honestly if it's not reachable.
 
