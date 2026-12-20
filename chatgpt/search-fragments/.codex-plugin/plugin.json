@@ -1,6 +1,6 @@
 {
   "name": "search-fragments",
-  "version": "0.2.16",
+  "version": "0.2.17",
   "description": "Cross-check answers and research all in one place.",
   "author": {
     "name": "Search Fragments",
@@ -101,7 +101,7 @@
         "demo_recording_url": "https://searchfragments.com/demo/chatgpt-demo.gif"
       },
       "publication": {
-        "release_notes": "0.2.16: listing copy aligned with the searchfragments.com homepage: cross-check answers and research all in one place. scan_document stays the first tool, and the Obsidian .zip export for AI-maintained research vaults is named."
+        "release_notes": "0.2.17: listing copy aligned with the searchfragments.com homepage: cross-check answers and research all in one place. scan_document stays the first tool, and the Obsidian .zip export for AI-maintained research vaults is named."
       }
     }
   }
